@@ -1,0 +1,17 @@
+# Keil C51 build outputs
+Objects/
+Listings/
+*.[lL][sS][tT]
+*.[mM]51
+*.[oO][bB][jJ]
+build_output.txt
+*.log
+
+# Keil user settings
+*.uvgui.*
+*.uvguix.*
+*.uvopt
+*.uvoptx
+
+# Local editor settings
+.vscode/
